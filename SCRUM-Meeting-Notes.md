@@ -1,6 +1,9 @@
 # Week 5 - Sprint 1
 ### Scrum Master: Marine Cossoul
 ### Note Taker: Sean Nesbit
+### Agenda:
+* Update the Agile board to reflect goals / progress for this week and detail Backlog
+* Discuss progress and future goals
 ### Notes:
 
 # Week 6 - Sprint 1
