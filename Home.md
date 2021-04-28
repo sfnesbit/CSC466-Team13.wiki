@@ -1,6 +1,8 @@
 # [Scrum Meeting Notes](https://github.com/sfnesbit/CSC466-Team13/wiki/SCRUM-Meeting-Notes)
 Meetings: Tuesday/Thursday 11am-12pm
 
+# [Project Pitch](https://github.com/sfnesbit/CSC466-Team13/blob/main/CSC%20466%20Team%2013%20Project%20Pitch.pdf)
+
 # [Sprint 1 Board](https://github.com/sfnesbit/CSC466-Team13/projects/1)
 Scrum Master: Marine Cossoul
 
