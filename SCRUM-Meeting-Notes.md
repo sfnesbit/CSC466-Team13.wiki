@@ -2,11 +2,11 @@
 ### Scrum Master: Marine Cossoul
 ### Note Taker: Sean Nesbit
 ### Agenda: 4/28/21
-* Update the Agile board to reflect goals / progress for this week and detail Backlog
+* ### Update the Agile board to reflect goals / progress for this week and detail Backlog
   * Discussed importance of backlog column
   * Decided to add it to current week in addition to TODO column
   * Has a more global scope than the weekly TODO column
-* Discuss progress and future goals
+* ### Discuss progress and future goals
   * Figured out where we need to make progress 
   * Mostly administrative
   * Starting development later in the week and this weekend
