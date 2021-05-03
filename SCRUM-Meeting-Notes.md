@@ -14,6 +14,8 @@
 # Week 6 - Sprint 1
 ### Scrum Master: Marine Cossoul
 ### Note Taker: Ty Farris
+### Agenda: 5/3/21
+* ### Progress Updates
 ### Notes:
 
 # Week 7 - Sprint 2
