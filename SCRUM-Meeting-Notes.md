@@ -16,6 +16,7 @@
 ### Note Taker: Ty Farris
 ### Agenda: 5/3/21
 * ### Progress Updates
+* ### Goals for this week: preprocessing, run through NN and see if it needs more processing to decrease runtime
 ### Notes:
 
 # Week 7 - Sprint 2
