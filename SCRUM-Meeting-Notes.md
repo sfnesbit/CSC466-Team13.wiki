@@ -17,7 +17,10 @@
 ### Agenda: 5/3/21
 * ### Progress Updates
 * ### Goals for this week: preprocessing, run through NN and see if it needs more processing to decrease runtime
-### Notes:
+### Notes: 
+* Everyone attended the weekly meetings. 
+* We researched different preprocessing strategies.
+* Split the data into train and test data.
 
 # Week 7 - Sprint 2
 ### Scrum Master: Ty Farris
