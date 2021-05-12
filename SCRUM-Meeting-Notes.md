@@ -25,7 +25,12 @@
 # Week 7 - Sprint 2
 ### Scrum Master: Ty Farris
 ### Note Taker: Sean Nesbit
+### Agenda: 5/12/21
+ * Partially implemented CNN with tensorflow
+ * Load and process images using Keras ImageDataGenerator
 ### Notes:
+ * ImageDataGenerator might be causing network to train extremely slowly (7+hrs)
+ * Switching to mnist to load images into array
 
 # Week 8 - Sprint 2
 ### Scrum Master: Ty Farris
