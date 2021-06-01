@@ -40,7 +40,12 @@
 # Week 9 - Sprint 3
 ### Scrum Master: Sean Nesbit
 ### Note Taker: Ty Farris
+### Agenda: 5/25/21
+ * Change the amount of data in existing dataset
+ * Change the model architecture
 ### Notes:
+ * Originally had 50 images for 101classes. Now currently have 1000 images for 20 classes. Validation accuracy went from 0.008 to 0.46
+ * Tried dropout, regularizers, and different layers but currently accuracy stays around 0.46
 
 # Week 10 - Sprint 3
 ### Scrum Master: Sean Nesbit
